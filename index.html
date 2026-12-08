@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rai Agencies | Electric Scooter Showroom &amp; Service Centre — Ichhapur, North Barrackpur</title>
+  <meta name="description" content="Rai Agencies (রাই এজেন্সিস) — Authorized EV scooter showroom &amp; service centre on Ghosh Para Rd, Ichhapur, North Barrackpur. Explore Ampere, YoBykes, Sri Hari e-scooters &amp; solar solutions." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Info Bar (Desktop) -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span>📍 Ghosh Para Rd, Sastitala, Ichhapur, North Barrackpur, WB 743144</span>
+      </div>
+      <div class="top-bar-right">
+        <span class="status-pill" id="store-status-pill">Tue–Sun: 9 AM–2 PM, 5–9:15 PM</span>
+        <a href="tel:+919874043748" class="top-link">📞 098740 43748</a>
+        <a href="tel:+918336901759" class="top-link">8336901759</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="Rai Agencies Home">
+        <img src="assets/logo.svg" alt="Rai Agencies Logo" width="210" height="45" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#scooters" class="nav-link">EV Scooters</a>
+        <a href="#calculator" class="nav-link">Savings</a>
+        <a href="#service" class="nav-link">Service &amp; Solar</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm hide-mobile">Book Test Ride</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <img src="assets/logo.svg" alt="Rai Agencies" width="180" height="38" />
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="drawer-links">
+      <a href="#top" class="drawer-link">Home</a>
+      <a href="#about" class="drawer-link">About Showroom</a>
+      <a href="#scooters" class="drawer-link">EV Scooters</a>
+      <a href="#calculator" class="drawer-link">EV Savings Calculator</a>
+      <a href="#service" class="drawer-link">Service Centre &amp; Solar</a>
+      <a href="#gallery" class="drawer-link">Showroom Gallery</a>
+      <a href="#reviews" class="drawer-link">Customer Reviews</a>
+      <a href="#contact" class="drawer-link">Book Test Ride / Contact</a>
+    </nav>
+    <div class="drawer-footer">
+      <a href="tel:+919874043748" class="btn btn-primary btn-block">📞 Call 098740 43748</a>
+      <a href="https://wa.me/919874043748?text=Hello%20Rai%20Agencies%2C%20I%20would%20like%20to%20enquire%20about%20electric%20scooters." target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-block">💬 WhatsApp Us</a>
+    </div>
+  </aside>
+
+  <main id="top">
+    <!-- 100% Width Hero Image Slider (Strictly NO Text Overlay on Slider Images) -->
+    <section class="hero-slider-section" aria-label="Showroom Image Slider">
+      <div class="hero-slider" id="hero-slider">
+        <div class="hero-slides" id="hero-slides">
+          <div class="hero-slide">
+            <img src="assets/images/scooter-lineup.jpg" alt="Rai Agencies Electric Scooters Lineup Inside Showroom" loading="eager" />
+          </div>
+          <div class="hero-slide">
+            <img src="assets/images/storefront-evening.jpg" alt="Rai Agencies Ampere and YoBykes Showroom Exterior" loading="eager" />
+          </div>
+          <div class="hero-slide">
+            <img src="assets/images/scooter-red-blue.jpg" alt="Red and Blue Electric Scooters at Rai Agencies" loading="eager" />
+          </div>
+        </div>
+
+        <button type="button" class="slider-arrow slider-prev" id="hero-prev" aria-label="Previous slide">&#10094;</button>
+        <button type="button" class="slider-arrow slider-next" id="hero-next" aria-label="Next slide">&#10095;</button>
+
+        <div class="slider-dots" id="hero-dots" role="tablist" aria-label="Slide pagination">
+          <button type="button" class="slider-dot active" data-slide="0" aria-label="Slide 1" aria-selected="true"></button>
+          <button type="button" class="slider-dot" data-slide="1" aria-label="Slide 2" aria-selected="false"></button>
+          <button type="button" class="slider-dot" data-slide="2" aria-label="Slide 3" aria-selected="false"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro & Value Proposition Band (Below Hero) -->
+    <section class="intro-band" id="about">
+      <div class="container">
+        <div class="intro-grid">
+          <div class="intro-content reveal">
+            <div class="eyebrow-row">
+              <span class="badge badge-emerald">⚡ Ichhapur's Trusted EV Hub</span>
+              <span class="badge badge-amber">★ 3.8 Google Rating (32 Reviews)</span>
+            </div>
+            <h1>Rai Agencies <span class="bengali-sub">(রাই এজেন্সিস)</span></h1>
+            <p class="lead">
+              Your neighborhood electric scooter showroom, multi-brand EV service centre, and solar energy partner in <strong>Ichhapur, North Barrackpur</strong>. Ride smart, save on daily fuel costs, and enjoy dependable after-sales support.
+            </p>
+            <div class="brand-strip" aria-label="Dealership Brands">
+              <span class="brand-chip">Ampere by Greaves</span>
+              <span class="brand-chip">YoBykes</span>
+              <span class="brand-chip">Sri Hari EV</span>
+              <span class="brand-chip">Solar Panels</span>
+            </div>
+            <div class="intro-cta-group">
+              <a href="#contact" class="btn btn-primary btn-lg">Book a Free Test Ride</a>
+              <a href="tel:+919874043748" class="btn btn-dark btn-lg">📞 Call 098740 43748</a>
+              <a href="#scooters" class="btn btn-outline btn-lg">Explore EV Models</a>
+            </div>
+          </div>
+
+          <div class="intro-stats reveal">
+            <div class="stat-card">
+              <span class="stat-value" data-count="15">0</span><span class="stat-suffix">p/km</span>
+              <span class="stat-label">Ultra-Low Running Cost</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value" data-count="120">0</span><span class="stat-suffix"> km</span>
+              <span class="stat-label">Up to Range / Charge</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value" data-count="6">0</span><span class="stat-suffix"> Days</span>
+              <span class="stat-label">Tue–Sun Service Support</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value" data-count="100">0</span><span class="stat-suffix">%</span>
+              <span class="stat-label">Zero Tailpipe Emission</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EV Scooter & E-Bike Showcase -->
+    <section class="section section-light" id="scooters">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Showroom Lineup</span>
+          <h2>Electric Scooters &amp; Clean Mobility</h2>
+          <p>Explore reliable, stylish, and budget-friendly electric scooters available at Rai Agencies, Ichhapur.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter EV Models">
+          <button type="button" class="filter-btn active" data-filter="all">All Models</button>
+          <button type="button" class="filter-btn" data-filter="ampere">Ampere EV</button>
+          <button type="button" class="filter-btn" data-filter="yobykes">YoBykes</button>
+          <button type="button" class="filter-btn" data-filter="srihari">Sri Hari EV</button>
+          <button type="button" class="filter-btn" data-filter="solar">Solar Solutions</button>
+        </div>
+
+        <div class="models-grid" id="models-grid">
+          <!-- Model 1 -->
+          <article class="model-card reveal" data-category="ampere">
+            <div class="model-media">
+              <img src="assets/images/scooter-red-solo.jpg" alt="Crimson Red Electric Scooter at Rai Agencies" loading="lazy" />
+              <span class="model-badge">Bestseller</span>
+            </div>
+            <div class="model-body">
+              <span class="model-brand">Ampere by Greaves</span>
+              <h3>City Cruiser High-Range EV</h3>
+              <p>Smooth hub-motor performance ideal for Ichhapur–Barrackpur daily commutes with comfortable pillion seating.</p>
+              <ul class="spec-pills">
+                <li>🔋 85–110 km Range</li>
+                <li>⚡ 4–5 Hr Charge</li>
+                <li>🛡️ LFP Battery</li>
+              </ul>
+              <div class="model-actions">
+                <button type="button" class="btn btn-primary btn-sm view-specs-btn"
+                  data-title="City Cruiser High-Range EV"
+                  data-brand="Ampere by Greaves"
+                  data-image="assets/images/scooter-red-solo.jpg"
+                  data-range="85–110 km per charge"
+                  data-charge="4 to 5 hours (standard home socket)"
+                  data-speed="Up to 55 km/h"
+                  data-features="Digital instrument cluster, telescopic front suspension, tubeless tyres, reverse mode, and spacious under-seat storage.">
+                  View Specs
+                </button>
+                <button type="button" class="btn btn-outline btn-sm book-model-btn" data-model="Ampere City Cruiser EV">Test Ride</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Model 2 -->
+          <article class="model-card reveal" data-category="yobykes">
+            <div class="model-media">
+              <img src="assets/images/scooter-silver-lime.jpg" alt="Silver and Lime Green YoBykes Electric Scooter" loading="lazy" />
+              <span class="model-badge badge-dark">No License Needed*</span>
+            </div>
+            <div class="model-body">
+              <span class="model-brand">YoBykes</span>
+              <h3>Yo Edge Low-Speed Commuter</h3>
+              <p>Lightweight, nimble, and easy to handle for students, seniors, and everyday neighborhood errands.</p>
+              <ul class="spec-pills">
+                <li>🔋 60–75 km Range</li>
+                <li>🪶 Lightweight</li>
+                <li>💳 Low EMI</li>
+              </ul>
+              <div class="model-actions">
+                <button type="button" class="btn btn-primary btn-sm view-specs-btn"
+                  data-title="Yo Edge Low-Speed Commuter"
+                  data-brand="YoBykes"
+                  data-image="assets/images/scooter-silver-lime.jpg"
+                  data-range="60–75 km per charge"
+                  data-charge="4 to 6 hours"
+                  data-speed="25 km/h (Low-speed category)"
+                  data-features="Detachable battery option, LED headlamp, front disc/drum brake options, ultra-low maintenance cost.">
+                  View Specs
+                </button>
+                <button type="button" class="btn btn-outline btn-sm book-model-btn" data-model="YoBykes Yo Edge">Test Ride</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Model 3 -->
+          <article class="model-card reveal" data-category="ampere">
+            <div class="model-media">
+              <img src="assets/images/scooter-grey-orange.jpg" alt="Sporty Grey and Orange Electric Scooter" loading="lazy" />
+              <span class="model-badge">Sport Edition</span>
+            </div>
+            <div class="model-body">
+              <span class="model-brand">Ampere by Greaves</span>
+              <h3>Sporty Urban Pro Scooter</h3>
+              <p>Bold dual-tone styling with quick pickup, bright LED lighting, and sturdy alloy wheels for Indian roads.</p>
+              <ul class="spec-pills">
+                <li>🔋 95+ km Range</li>
+                <li>🚀 Dual Ride Modes</li>
+                <li>🛞 Alloy Wheels</li>
+              </ul>
+              <div class="model-actions">
+                <button type="button" class="btn btn-primary btn-sm view-specs-btn"
+                  data-title="Sporty Urban Pro Scooter"
+                  data-brand="Ampere by Greaves"
+                  data-image="assets/images/scooter-grey-orange.jpg"
+                  data-range="95–120 km per charge"
+                  data-charge="4.5 hours"
+                  data-speed="Up to 65 km/h"
+                  data-features="Eco &amp; Power ride modes, regenerative braking, USB mobile charging port, anti-theft alarm.">
+                  View Specs
+                </button>
+                <button type="button" class="btn btn-outline btn-sm book-model-btn" data-model="Sporty Urban Pro Scooter">Test Ride</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Model 4 -->
+          <article class="model-card reveal" data-category="srihari">
+            <div class="model-media">
+              <img src="assets/images/scooter-red-display.jpg" alt="Sri Hari Red Electric Scooters Display" loading="lazy" />
+              <span class="model-badge badge-amber">Value Pick</span>
+            </div>
+            <div class="model-body">
+              <span class="model-brand">Sri Hari EV</span>
+              <h3>Family Comfort E-Scooter</h3>
+              <p>Affordable, durable electric scooter built for family utility, wide footboard, and smooth daily rides.</p>
+              <ul class="spec-pills">
+                <li>🔋 70–85 km Range</li>
+                <li>🛋️ Wide Seat</li>
+                <li>💰 Budget Friendly</li>
+              </ul>
+              <div class="model-actions">
+                <button type="button" class="btn btn-primary btn-sm view-specs-btn"
+                  data-title="Family Comfort E-Scooter"
+                  data-brand="Sri Hari EV"
+                  data-image="assets/images/scooter-red-display.jpg"
+                  data-range="70–85 km per charge"
+                  data-charge="5 hours"
+                  data-speed="25–45 km/h"
+                  data-features="Heavy-duty chassis, wide flat footboard for groceries, key-fob remote lock, reliable rear shock absorbers.">
+                  View Specs
+                </button>
+                <button type="button" class="btn btn-outline btn-sm book-model-btn" data-model="Sri Hari Family Comfort EV">Test Ride</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Model 5 -->
+          <article class="model-card reveal" data-category="yobykes">
+            <div class="model-media">
+              <img src="assets/images/scooter-grey-silver.jpg" alt="Classic Grey and Silver Electric Scooters" loading="lazy" />
+              <span class="model-badge">Classic Series</span>
+            </div>
+            <div class="model-body">
+              <span class="model-brand">YoBykes / Multi-Brand</span>
+              <h3>Executive Commuter Series</h3>
+              <p>Refined metallic finishes with quiet electric motor, reliable braking, and easy home charging.</p>
+              <ul class="spec-pills">
+                <li>🔋 75 km Range</li>
+                <li>🔌 5A Home Plug</li>
+                <li>🔇 Silent Drive</li>
+              </ul>
+              <div class="model-actions">
+                <button type="button" class="btn btn-primary btn-sm view-specs-btn"
+                  data-title="Executive Commuter Series"
+                  data-brand="YoBykes / Multi-Brand"
+                  data-image="assets/images/scooter-grey-silver.jpg"
+                  data-range="75 km per charge"
+                  data-charge="4–5 hours"
+                  data-speed="Up to 45 km/h"
+                  data-features="Metallic paint finish, bright DRLs, comfortable ergonomic grips, low-cost spare parts availability.">
+                  View Specs
+                </button>
+                <button type="button" class="btn btn-outline btn-sm book-model-btn" data-model="Executive Commuter Series">Test Ride</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Model 6 (Solar) -->
+          <article class="model-card reveal" data-category="solar">
+            <div class="model-media">
+              <img src="assets/images/storefront-day.jpg" alt="Rai Agencies Showroom and Solar Panel Solutions" loading="lazy" />
+              <span class="model-badge badge-emerald">Clean Energy</span>
+            </div>
+            <div class="model-body">
+              <span class="model-brand">Rai Agencies Energy</span>
+              <h3>Solar Panel Sales &amp; Installation</h3>
+              <p>Power your home and charge your EV scooter with clean rooftop solar panels installed by our team.</p>
+              <ul class="spec-pills">
+                <li>☀️ Rooftop Solar</li>
+                <li>🔌 EV Home Charging</li>
+                <li>🛠️ Full Setup</li>
+              </ul>
+              <div class="model-actions">
+                <button type="button" class="btn btn-primary btn-sm view-specs-btn"
+                  data-title="Solar Panel Sales &amp; Installation"
+                  data-brand="Rai Agencies Energy"
+                  data-image="assets/images/storefront-day.jpg"
+                  data-range="1 kW – 5 kW+ Home &amp; Shop Systems"
+                  data-charge="Daytime solar generation + battery backup"
+                  data-speed="Professional site inspection &amp; installation"
+                  data-features="High-efficiency solar panels, inverter &amp; battery pairing, ideal for charging EV scooters at near-zero electricity cost.">
+                  View Details
+                </button>
+                <button type="button" class="btn btn-outline btn-sm book-model-btn" data-model="Solar Panel Consultation">Enquire</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Petrol vs. EV Savings Calculator -->
+    <section class="section section-dark" id="calculator">
+      <div class="container">
+        <div class="calc-wrapper reveal">
+          <div class="calc-info">
+            <span class="section-tag tag-glow">Smart Savings Estimator</span>
+            <h2>See How Much You Save Switching to EV</h2>
+            <p>
+              With petrol around ₹105/litre in West Bengal and EV charging costing roughly ₹0.20/km, an electric scooter pays for itself fast. Slide to match your daily ride:
+            </p>
+            <div class="calc-control">
+              <div class="calc-label-row">
+                <label for="daily-km-range">Your Daily Ride Distance</label>
+                <strong id="daily-km-output">30 km / day</strong>
+              </div>
+              <input type="range" id="daily-km-range" min="10" max="100" step="5" value="30" />
+              <div class="range-ticks">
+                <span>10 km</span>
+                <span>50 km</span>
+                <span>100 km</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <div class="calc-result-card highlight">
+              <span class="calc-result-label">Estimated Yearly Savings</span>
+              <strong class="calc-result-value" id="yearly-savings">₹22,995</strong>
+              <span class="calc-result-sub">Saved every year vs. petrol scooter</span>
+            </div>
+            <div class="calc-mini-grid">
+              <div class="calc-result-card">
+                <span class="calc-result-label">Monthly Savings</span>
+                <strong class="calc-result-value-sm" id="monthly-savings">₹1,916</strong>
+              </div>
+              <div class="calc-result-card">
+                <span class="calc-result-label">CO₂ Reduced / Year</span>
+                <strong class="calc-result-value-sm" id="co2-saved">492 kg</strong>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-amber btn-block">Switch to EV — Book Free Test Ride</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showroom, Service Centre & Why Choose Us -->
+    <section class="section" id="service">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Complete EV Care</span>
+          <h2>Showroom, Service Centre &amp; Genuine Spares</h2>
+          <p>More than just sales — Rai Agencies provides experienced technicians, transparent guidance, and long-term EV support.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card reveal">
+            <div class="feature-icon">🔧</div>
+            <h3>Dedicated EV Service Centre</h3>
+            <p>Experienced mechanics trained in hub motors, controllers, wiring harnesses, and lithium/lead-acid battery diagnostics.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon">🔋</div>
+            <h3>Battery &amp; Charger Support</h3>
+            <p>Battery health checkups, genuine replacement chargers, and upgrade advice for maximum daily range.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon">🤝</div>
+            <h3>Polite &amp; Knowledgeable Staff</h3>
+            <p>Honest model comparisons across Ampere, YoBykes, and Sri Hari so you pick the right scooter for your budget.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon">☀️</div>
+            <h3>Solar Panel Integration</h3>
+            <p>We also sell and install solar panels — helping households cut electricity bills while charging their e-bikes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showroom Photo Gallery -->
+    <section class="section section-light" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Real Showroom Photos</span>
+          <h2>Inside Rai Agencies, Ichhapur</h2>
+          <p>Click any photo to view it full-screen.</p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <button type="button" class="gallery-item reveal" data-src="assets/images/storefront-day.jpg" data-caption="Rai Agencies Showroom Exterior — Ghosh Para Rd, Ichhapur">
+            <img src="assets/images/storefront-day.jpg" alt="Rai Agencies Showroom Exterior Daytime" loading="lazy" />
+          </button>
+          <button type="button" class="gallery-item reveal" data-src="assets/images/storefront-evening.jpg" data-caption="Rai Agencies Evening Storefront — Ampere &amp; YoBykes">
+            <img src="assets/images/storefront-evening.jpg" alt="Rai Agencies Storefront Evening" loading="lazy" />
+          </button>
+          <button type="button" class="gallery-item reveal" data-src="assets/images/scooter-lineup.jpg" alt="Multi-color EV Scooters Lineup" data-caption="Multi-Color Electric Scooter Lineup">
+            <img src="assets/images/scooter-lineup.jpg" alt="Multi-Color Electric Scooter Lineup" loading="lazy" />
+          </button>
+          <button type="button" class="gallery-item reveal" data-src="assets/images/scooter-red-blue.jpg" data-caption="Red &amp; Blue Electric Scooters in Stock">
+            <img src="assets/images/scooter-red-blue.jpg" alt="Red and Blue Electric Scooters" loading="lazy" />
+          </button>
+          <button type="button" class="gallery-item reveal" data-src="assets/images/scooter-red-display.jpg" data-caption="Red Electric Scooters Display">
+            <img src="assets/images/scooter-red-display.jpg" alt="Red Electric Scooters Display" loading="lazy" />
+          </button>
+          <button type="button" class="gallery-item reveal" data-src="assets/images/scooter-grey-orange.jpg" data-caption="Sporty Grey &amp; Orange Electric Scooter">
+            <img src="assets/images/scooter-grey-orange.jpg" alt="Grey and Orange Electric Scooter" loading="lazy" />
+          </button>
+          <button type="button" class="gallery-item reveal" data-src="assets/images/scooter-silver-lime.jpg" data-caption="Silver &amp; Lime Green Electric Scooter">
+            <img src="assets/images/scooter-silver-lime.jpg" alt="Silver and Lime Electric Scooter" loading="lazy" />
+          </button>
+          <button type="button" class="gallery-item reveal" data-src="assets/images/scooter-grey-silver.jpg" data-caption="Grey &amp; Silver Commuter EV Scooters">
+            <img src="assets/images/scooter-grey-silver.jpg" alt="Grey and Silver Electric Scooters" loading="lazy" />
+          </button>
+          <button type="button" class="gallery-item reveal" data-src="assets/images/scooter-red-solo.jpg" data-caption="Crimson Red Electric Scooter">
+            <img src="assets/images/scooter-red-solo.jpg" alt="Red Electric Scooter" loading="lazy" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Google Reviews</span>
+          <h2>What Our Customers Say</h2>
+          <p>Rated <strong>3.8 ★ across 32 Google reviews</strong> — appreciated for polite staff, affordable pricing, and dependable EV servicing.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-text">
+              “One of the best branded electric scooters showroom as well as electric scooter service centre situated in Ichapur Kalitala North 24 Parganas at affordable prices. The behaviour of the staffs are very much pleasant and experienced.”
+            </p>
+            <div class="review-author">
+              <span class="avatar">RB</span>
+              <div>
+                <strong>Rahul Biswas</strong>
+                <span>Local Guide · Google Review</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-text">
+              “Variety of scooters having different price range, affordable and durable. The staffs have a kind gesture as well. Especially their service centre and management is commendable!”
+            </p>
+            <div class="review-author">
+              <span class="avatar">MP</span>
+              <div>
+                <strong>Mousumi Pal</strong>
+                <span>Verified Customer · Google Review</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-text">
+              “You can find almost all kinds of e-bikes here. Now they are selling &amp; installing solar panels also. Very polite owner and well stocked, knowledgeable environment.”
+            </p>
+            <div class="review-author">
+              <span class="avatar">SS</span>
+              <div>
+                <strong>Suman Sur</strong>
+                <span>Local Guide · Google Review</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact, Hours, Map & Test Ride Booking -->
+    <section class="section section-light" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Visit Showroom</span>
+          <h2>Book a Test Ride or Visit Rai Agencies</h2>
+          <p>Drop by our showroom on Ghosh Para Rd, Ichhapur, or send your enquiry below.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Booking Form -->
+          <div class="contact-card reveal">
+            <h3>Book Test Ride / Enquiry</h3>
+            <form id="enquiry-form" novalidate>
+              <div class="form-group">
+                <label for="cust-name">Full Name *</label>
+                <input type="text" id="cust-name" name="name" placeholder="Enter your name" required />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cust-phone">Mobile Number *</label>
+                  <input type="tel" id="cust-phone" name="phone" placeholder="10-digit mobile number" required pattern="[0-9+\s-]{10,15}" />
+                </div>
+                <div class="form-group">
+                  <label for="cust-model">Interested Model</label>
+                  <select id="cust-model" name="model">
+                    <option value="General EV Enquiry">General EV Enquiry</option>
+                    <option value="Ampere City Cruiser EV">Ampere City Cruiser EV</option>
+                    <option value="YoBykes Yo Edge">YoBykes Yo Edge</option>
+                    <option value="Sporty Urban Pro Scooter">Sporty Urban Pro Scooter</option>
+                    <option value="Sri Hari Family Comfort EV">Sri Hari Family Comfort EV</option>
+                    <option value="Executive Commuter Series">Executive Commuter Series</option>
+                    <option value="EV Servicing / Spare Parts">EV Servicing / Spare Parts</option>
+                    <option value="Solar Panel Consultation">Solar Panel Consultation</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="cust-message">Message / Preferred Visit Time</label>
+                <textarea id="cust-message" name="message" rows="3" placeholder="E.g. Morning 11 AM or Evening 6 PM test ride..."></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-lg btn-block">Submit Test Ride Request</button>
+              </div>
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+
+          <!-- Showroom Info, Hours & Map -->
+          <div class="info-stack reveal">
+            <div class="contact-card">
+              <h3>Showroom Contact &amp; Hours</h3>
+              <ul class="info-list">
+                <li>
+                  <strong>Address:</strong>
+                  <span>Ghosh Para Rd, Sastitala, Ichhapur Defence Estate, North Barrackpur, West Bengal 743144</span>
+                </li>
+                <li>
+                  <strong>Phone:</strong>
+                  <span>
+                    <a href="tel:+919874043748">098740 43748</a> /
+                    <a href="tel:+918336901759">8336901759</a>
+                  </span>
+                </li>
+                <li>
+                  <strong>Opening Hours:</strong>
+                  <div class="hours-grid">
+                    <span>Tuesday – Sunday</span><span>9:00 AM – 2:00 PM, 5:00 PM – 9:15 PM</span>
+                    <span>Monday</span><span class="closed-text">Closed</span>
+                  </div>
+                </li>
+              </ul>
+              <div class="info-cta-row">
+                <a href="https://maps.app.goo.gl/tNZFaFmhTFeR3c946" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">📍 Open in Google Maps</a>
+                <a href="https://wa.me/919874043748?text=Hello%20Rai%20Agencies%2C%20I%20want%20to%20book%20a%20test%20ride." target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">💬 Chat on WhatsApp</a>
+              </div>
+            </div>
+
+            <div class="map-card">
+              <iframe
+                title="Rai Agencies Ichhapur Location Map"
+                src="https://maps.google.com/maps?q=Rai+Agencies,+Ghosh+Para+Rd,+Ichhapur,+North+Barrackpur,+West+Bengal+743144&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo-light.svg" alt="Rai Agencies Logo" width="210" height="45" />
+        <p>Authorized EV scooter showroom, multi-brand e-bike service centre, and solar energy dealer in Ichhapur, North Barrackpur.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#about">About Us</a>
+        <a href="#scooters">EV Scooters</a>
+        <a href="#calculator">Savings Calculator</a>
+        <a href="#service">Service &amp; Solar</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Book Test Ride</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Reach Us</h4>
+        <p>Ghosh Para Rd, Sastitala, Ichhapur Defence Estate, North Barrackpur, WB 743144</p>
+        <p><a href="tel:+919874043748">📞 098740 43748</a> · <a href="tel:+918336901759">8336901759</a></p>
+        <p>Tue–Sun: 9 AM–2 PM, 5–9:15 PM (Mon Closed)</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>&copy; <span id="year">2026</span> Rai Agencies (রাই এজেন্সিস). All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Quick Bar -->
+  <div class="mobile-sticky-bar" aria-label="Quick Contact Actions">
+    <a href="tel:+919874043748" class="sticky-action">📞 Call</a>
+    <a href="https://wa.me/919874043748?text=Hello%20Rai%20Agencies%2C%20I%20would%20like%20to%20know%20about%20EV%20scooters." target="_blank" rel="noopener noreferrer" class="sticky-action sticky-wa">💬 WhatsApp</a>
+    <a href="#contact" class="sticky-action sticky-book">⚡ Book Ride</a>
+  </div>
+
+  <!-- Model Specs Modal -->
+  <div class="modal-backdrop" id="specs-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close specifications">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-image">
+          <img id="modal-img" src="" alt="" />
+        </div>
+        <div class="modal-details">
+          <span class="model-brand" id="modal-brand"></span>
+          <h3 id="modal-title"></h3>
+          <dl class="modal-specs-list">
+            <div><dt>Range</dt><dd id="modal-range"></dd></div>
+            <div><dt>Charging Time</dt><dd id="modal-charge"></dd></div>
+            <div><dt>Top Speed</dt><dd id="modal-speed"></dd></div>
+            <div><dt>Key Features</dt><dd id="modal-features"></dd></div>
+          </dl>
+          <button type="button" class="btn btn-primary btn-block" id="modal-book-btn">Book Test Ride for This Model</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox-backdrop" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo Lightbox" hidden>
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo">&times;</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photo">&#10094;</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photo">&#10095;</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
